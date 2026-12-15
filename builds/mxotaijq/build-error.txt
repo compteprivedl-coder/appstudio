@@ -1,0 +1,34 @@
+== Journal de compilation (mxotaijq) ==
+Source prête : /home/runner/work/appstudio/appstudio/builds/mxotaijq/app.zip | icône : False
+Module Gradle : /home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/app/build.gradle.kts | applicationId = com.lignee.genealogie | version = 3.0.0 (3)
+Manifeste : /home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/app/src/main/AndroidManifest.xml
+MODULE=/home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/app
+Onglet Fonction : désactivé (Description.md, Captures et Animation ne sont pas inclus)
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+e: file:///home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/settings.gradle.kts:5:41: Illegal escape: '\.'
+e: file:///home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/settings.gradle.kts:6:41: Illegal escape: '\.'
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Settings file '/home/runner/work/appstudio/appstudio/work/src/LigneeGenealogieAndroid-v3/settings.gradle.kts' line: 5
+
+* What went wrong:
+Script compilation errors:
+
+  Line 5:                 includeGroupByRegex("com\.android.*")
+                                                  ^ Illegal escape: '\.'
+
+  Line 6:                 includeGroupByRegex("com\.google.*")
+                                                  ^ Illegal escape: '\.'
+
+2 errors
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 6s
